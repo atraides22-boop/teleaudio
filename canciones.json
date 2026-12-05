@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-11-30",
+            "titulo": "Entre Sobras Y Sobras Me Faltas",
+            "artista": "Antonio Orozco, Sebastián Yatra",
+            "youtube": "https://youtu.be/DjFb0Vt43Xo",
+            "spotify": "https://open.spotify.com/track/4lYGDM2P0P6NosnaoFiPqB?si=xSxMaN0KTzCCiUCiEabquQ&utm_source=copy-link&sci=spotify%3Acard-config%3A27uHkd95q89L142dySufAI",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/DjFb0Vt43Xo/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-11-29",
             "titulo": "Viva la Libertad",
             "artista": "Pedro Pastor",
