@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-11",
+            "titulo": "La otra mitad",
+            "artista": "Iván Ferreiro",
+            "youtube": "https://youtu.be/JWwnFXvety8",
+            "spotify": "https://open.spotify.com/track/3hybFm5g4388ySTC5isw7T?si=VgyouJ9hQLybV6runukAyg&utm_source=copy-link&sci=spotify%3Acard-config%3A5PhH6dvolpNEC4YgNpfBY2",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/JWwnFXvety8/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-10",
             "titulo": "Pasos de Cero",
             "artista": "Pablo Alborán",
