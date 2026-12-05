@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-11-24",
+            "titulo": "'Subiendo como El Chava Jiménez'",
+            "artista": "La M.O.D.A., Leiva",
+            "youtube": "https://youtu.be/x6TkFxKBTT8",
+            "spotify": "https://open.spotify.com/track/67Ud4aao7DQmlsLphnTeoq?si=1HLCi6irQbu9XI0E7MpIgw&utm_source=copy-link&sci=spotify%3Acard-config%3A2uu8OGiYTBrfaDp6LX5SIQ",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/x6TkFxKBTT8/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-11-23",
             "titulo": "Querida Yo",
             "artista": "Yami Safdie, Camilo",
