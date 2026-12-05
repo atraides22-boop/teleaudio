@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-12",
+            "titulo": "Colegas (Amaral Versiona a Babi)",
+            "artista": "Amaral",
+            "youtube": "https://youtu.be/ZLmyWESk694",
+            "spotify": "https://open.spotify.com/track/1Hojw7r7M83VPtStSIC93s?si=NXtxqR2nTbCMp3H9L5PPVQ&utm_source=copy-link&sci=spotify%3Acard-config%3A1b5SEe7Z5RSwYFYbCQ7azk",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/ZLmyWESk694/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-11",
             "titulo": "La otra mitad",
             "artista": "Iván Ferreiro",
