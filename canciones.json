@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-11-29",
+            "titulo": "Viva la Libertad",
+            "artista": "Pedro Pastor",
+            "youtube": "https://youtu.be/GKGMEzoBLFQ",
+            "spotify": "https://open.spotify.com/track/0XiMCSR5uA5Qj1y9ZTz89w?si=tkAidIGURwCOli7DcwZOCg&utm_source=copy-link&sci=spotify%3Acard-config%3A6IxDtXxzmBaY5iBrr0CMNR",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/GKGMEzoBLFQ/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-11-28",
             "titulo": "la corriente",
             "artista": "Valeria Castro",
