@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-11-23",
+            "titulo": "Querida Yo",
+            "artista": "Yami Safdie, Camilo",
+            "youtube": "https://youtu.be/UhkFdlF5Mhw",
+            "spotify": "https://open.spotify.com/track/1dXfyBNV1Dv6Qj73bCtdrk?si=RT5IIrKWSWyF94wXqcTAXQ&utm_source=copy-link&sci=spotify%3Acard-config%3A1fPhGB3SYgWXg80h7GosjJ",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/UhkFdlF5Mhw/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-11-22",
             "titulo": "Cinecittà",
             "artista": "Luis Ramiro",
