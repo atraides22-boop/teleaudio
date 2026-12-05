@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-07",
+            "titulo": "180 Grados",
+            "artista": "Sidecars",
+            "youtube": "https://youtu.be/Ogy61DLL0uU",
+            "spotify": "https://open.spotify.com/track/4LbYEer1th0EbWPsvGqe0e?si=L01LRwO8TjimNBx-ruGg6g&utm_source=copy-link&sci=spotify%3Acard-config%3A5GsIikKz4L6Ngy4M0NdD6e",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/Ogy61DLL0uU/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-06",
             "titulo": "Desde cuando (Acústico)",
             "artista": "Alejandro Sanz",
