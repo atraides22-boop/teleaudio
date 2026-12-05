@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-04",
+            "titulo": "Al olvido ft. Rozalén, Mikel Izal, Coque Malla, Noni de Lori Meyers y Ara Malikian",
+            "artista": "Elefantes",
+            "youtube": "https://youtu.be/jgo6C2c0v_w",
+            "spotify": "https://open.spotify.com/track/1mdhofvKsUQ90nba9UpKfO?si=O01j8v9ARriciCbaOkBVpw&utm_source=copy-link&sci=spotify%3Acard-config%3A4EEHAC1106W6qpiqIvTgVN",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/jgo6C2c0v_w/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-03",
             "titulo": "La Fe",
             "artista": "Mikel Izal",
