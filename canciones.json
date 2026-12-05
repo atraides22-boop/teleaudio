@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-10",
+            "titulo": "Pasos de Cero",
+            "artista": "Pablo Alborán",
+            "youtube": "https://youtu.be/Dj1MRUkZu6s",
+            "spotify": "https://open.spotify.com/track/18mmN3VrFWRi6SsSBJf6WJ?si=skIXo8p3Q4SQ9wUBH4Oy7A&utm_source=copy-link&sci=spotify%3Acard-config%3A56S43HvQD9ilZeapwVhNay",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/Dj1MRUkZu6s/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-09",
             "titulo": "Charo (Vídeo Oficial)",
             "artista": "Quique González & Los Detectives",
