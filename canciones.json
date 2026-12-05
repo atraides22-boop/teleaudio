@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-09",
+            "titulo": "Charo (Vídeo Oficial)",
+            "artista": "Quique González & Los Detectives",
+            "youtube": "https://youtu.be/q1U5Bt_7O5E",
+            "spotify": "https://open.spotify.com/track/3WIqOmbVEbDEtyoj4MFiXK?si=UeFVMAfGSWe9VEdd8zbF8Q&utm_source=copy-link&sci=spotify%3Acard-config%3A1AzSJlzUNkg0rU5d4ccPOx",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/q1U5Bt_7O5E/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-08",
             "titulo": "Soy Afortunado (Acústico)",
             "artista": "Manuel Carrasco",
