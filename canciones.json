@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-03",
+            "titulo": "La Fe",
+            "artista": "Mikel Izal",
+            "youtube": "https://youtu.be/6Yfd-lzksRs",
+            "spotify": "https://open.spotify.com/track/0SBVWdKHFUDSU0zh3XiWvl?si=hZL1qnfIRQ-tt5SD7rp-vQ&utm_source=copy-link&sci=spotify%3Acard-config%3A1qUGt6QsQ9QnJc5E6gCXoL",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/6Yfd-lzksRs/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-02",
             "titulo": "El Viejo Boxeador",
             "artista": "Marwán, Kevin Johansen",
