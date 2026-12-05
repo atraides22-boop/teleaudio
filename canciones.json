@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-11-28",
+            "titulo": "la corriente",
+            "artista": "Valeria Castro",
+            "youtube": "https://youtu.be/6k_Ugpu7BqY",
+            "spotify": "https://open.spotify.com/track/3wFJRE20CNfzL0CqRj45Vn?si=C4EN7DC5SE2rfP2ZnHjPtA&utm_source=copy-link&sci=spotify%3Acard-config%3A6c4u6ufmtFuLOWgINYUQkA",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/6k_Ugpu7BqY/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-11-27",
             "titulo": "Sin Vergüenza",
             "artista": "Arde Bogotá, Dani Fernández",
