@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-11-21",
+            "titulo": "Solo para Ti",
+            "artista": "La Otra",
+            "youtube": "https://youtu.be/kKth-tMNOMI",
+            "spotify": "https://open.spotify.com/track/6el7pMTZwQEWfpFNg5leuh?si=cmkxOGFGQquvV1gJ8c_epQ&utm_source=copy-link&sci=spotify%3Acard-config%3A0Y6UTyOQEglHvy0ZFb6ISW",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/kKth-tMNOMI/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-11-20",
             "titulo": "Por la Mar Chica del Puerto",
             "artista": "Mayte Martín",
