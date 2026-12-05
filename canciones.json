@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-05",
+            "titulo": "Atunes en el paraíso",
+            "artista": "Javier Ruibal",
+            "youtube": "https://youtu.be/JtQbDTT_HCo",
+            "spotify": "https://open.spotify.com/track/6wqGzigbn1VGiI4p7fTcrW?si=jdBh89sLTvGASJIh6LU7Fw&utm_source=copy-link&sci=spotify%3Acard-config%3A3iNPYyKIcYTXzS4yhngPID",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/JtQbDTT_HCo/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-04",
             "titulo": "Al olvido ft. Rozalén, Mikel Izal, Coque Malla, Noni de Lori Meyers y Ara Malikian",
             "artista": "Elefantes",
