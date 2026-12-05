@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-02",
+            "titulo": "El Viejo Boxeador",
+            "artista": "Marwán, Kevin Johansen",
+            "youtube": "https://youtu.be/-PwkOZaJ3dA",
+            "spotify": "https://open.spotify.com/track/1pUKP4ogF5MsEoVyTU7V0i?si=G24kKw8jR_a6rnKD--RI2Q&utm_source=copy-link&sci=spotify%3Acard-config%3A5GEMX76rYrSobDFS6wD4je",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/-PwkOZaJ3dA/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-01",
             "titulo": "He sido",
             "artista": "Vanesa Martín",
