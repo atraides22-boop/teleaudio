@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-11-20",
+            "titulo": "Por la Mar Chica del Puerto",
+            "artista": "Mayte Martín",
+            "youtube": "https://youtu.be/2UPFyb8vUfA",
+            "spotify": "https://open.spotify.com/track/7GcAlvmQk6sZ2pMgvvJT0b?si=zi9F_QEjStKExrb6-5W3fA&utm_source=copy-link&sci=spotify%3Acard-config%3A76Nsg4MJjg6wFdocETbph1",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/2UPFyb8vUfA/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-11-19",
             "titulo": "Termonuclear",
             "artista": "Coque Malla",
