@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-22",
+            "titulo": "Cinecittà",
+            "artista": "Luis Ramiro",
+            "youtube": "https://youtu.be/CdZKde4_ktk",
+            "spotify": "https://open.spotify.com/track/4pZewwpelLTOukIjI67aXM?si=QFmQb_tARHiFZhfs5qWQjA&utm_source=copy-link&sci=spotify%3Acard-config%3A0EbGHDbU52ClFIqWXrGOuh",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/CdZKde4_ktk/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-11-21",
             "titulo": "Solo para Ti",
             "artista": "La Otra",
