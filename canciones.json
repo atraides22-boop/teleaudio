@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-08",
+            "titulo": "Soy Afortunado (Acústico)",
+            "artista": "Manuel Carrasco",
+            "youtube": "https://youtu.be/Klpw966OFng",
+            "spotify": "https://open.spotify.com/track/5PiHu9RhiNCbLul7pDvjSE?si=JUbKxdX7RzOV9CCjGGeDgQ&utm_source=copy-link&sci=spotify%3Acard-config%3A4JLPOdoqpgP8iTWUoThRMt",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/Klpw966OFng/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-07",
             "titulo": "180 Grados",
             "artista": "Sidecars",
