@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-11-25",
+            "titulo": "Y se fue (feat. Nil Moliner)",
+            "artista": "La Pegatina",
+            "youtube": "https://youtu.be/wm-VzMMQjXQ",
+            "spotify": "https://open.spotify.com/track/68lRFStoVNa4aF3AikXllS?si=81Yog05IQbuy5pdJmhCf0Q&utm_source=copy-link&sci=spotify%3Acard-config%3A5siGDQqon9HFkgE5L3pSBT",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/wm-VzMMQjXQ/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-11-24",
             "titulo": "'Subiendo como El Chava Jiménez'",
             "artista": "La M.O.D.A., Leiva",
