@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-06",
+            "titulo": "Desde cuando (Acústico)",
+            "artista": "Alejandro Sanz",
+            "youtube": "https://youtu.be/RN2QmLsP9TY",
+            "spotify": "https://open.spotify.com/track/425gjPYWamy10jnE8q38o6?si=x9gHBiLWRe-mJljVb6qOOg&utm_source=copy-link&sci=spotify%3Acard-config%3A1xkKI4rVQF1Wy27SNi1Qls",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/RN2QmLsP9TY/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-05",
             "titulo": "Atunes en el paraíso",
             "artista": "Javier Ruibal",
