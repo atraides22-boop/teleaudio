@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-01",
+            "titulo": "He sido",
+            "artista": "Vanesa Martín",
+            "youtube": "https://youtu.be/ObyuQ-hkbIs",
+            "spotify": "https://open.spotify.com/track/4iejnjpuEuh1BDoFNj2h5E?si=IV4YEwe8TNiyStzlcSO73Q&utm_source=copy-link&sci=spotify%3Acard-config%3A0fBvOJf1qYV0UAOR3jAER0",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/ObyuQ-hkbIs/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-11-30",
             "titulo": "Entre Sobras Y Sobras Me Faltas",
             "artista": "Antonio Orozco, Sebastián Yatra",
