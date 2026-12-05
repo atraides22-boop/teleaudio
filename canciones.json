@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-11-26",
+            "titulo": "Volverte a Ver",
+            "artista": "Siloé",
+            "youtube": "https://youtu.be/ngsDNBy8XuM",
+            "spotify": "https://open.spotify.com/track/2PeWjwwAzxrJfpdVpAc44o?si=K5cn77W3Qfi__k1-8diWOg&utm_source=copy-link&sci=spotify%3Acard-config%3A5mbTaf336MiQPyKVTcUzuh",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/ngsDNBy8XuM/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-11-25",
             "titulo": "Y se fue (feat. Nil Moliner)",
             "artista": "La Pegatina",
