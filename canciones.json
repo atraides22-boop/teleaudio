@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-16",
+            "titulo": "Charo",
+            "artista": "Quique González & Los Detectives",
+            "youtube": "https://youtu.be/q1U5Bt_7O5E?is=9bVsAPpNj02q6zDu",
+            "spotify": "https://open.spotify.com/track/3WIqOmbVEbDEtyoj4MFiXK?si=SHL5CfaJTpO69G_lClCNmw&utm_source=copy-link&sci=spotify%3Acard-config%3A1Fz3b2qFHvxicMPrWmhwJz",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/q1U5Bt_7O5E/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-15",
             "titulo": "La Vida Cañón",
             "artista": "Alcalá Norte",
