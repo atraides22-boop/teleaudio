@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-13",
+            "titulo": "Música de Ascensores",
+            "artista": "Love Of Lesbian",
+            "youtube": "https://youtu.be/HUcLNOxd1IY?is=IaVlqUSdxA01fXLQ",
+            "spotify": "https://open.spotify.com/track/3tnmS2dhJICjZoJdxMfDRm?si=XZupqlJ1QiGvX_8O4i1D9A&utm_source=copy-link&sci=spotify%3Acard-config%3A4SyHvigRe5jpVGB6bxJ5F9",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/HUcLNOxd1IY/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-12",
             "titulo": "Colegas (Amaral Versiona a Babi)",
             "artista": "Amaral",
