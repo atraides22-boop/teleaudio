@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-15",
+            "titulo": "La Vida Cañón",
+            "artista": "Alcalá Norte",
+            "youtube": "https://youtu.be/bEsR92p_zRM?is=Lkd-g_0wMJL1TGc2",
+            "spotify": "https://open.spotify.com/track/6ou443eT6aXOCxcX9Jrnee?si=y1MAwx58StaUhITPhX5Rvw&utm_source=copy-link&sci=spotify%3Acard-config%3A0wPu3ZeAhKue4RozRp7gKo",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/bEsR92p_zRM/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-14",
             "titulo": "Para tocar el cielo / \"Tontxu & Compañía\"",
             "artista": "Tontxu & María Rozalén",
