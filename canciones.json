@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-23",
+            "titulo": "Esquina de la sombra (álbum Correntada)",
+            "artista": "El Plan de la Mariposa",
+            "youtube": "https://youtu.be/8gS233OifhY?is=s_5HE6h2bV1n2yFQ",
+            "spotify": "https://open.spotify.com/track/5wq9WMmC3FzC7k1x6yVfAG?si=J_fyRe4DRv-rG-9Wix-g9g&utm_source=copy-link&sci=spotify%3Acard-config%3A1sy9Whuo2nbDFj3eFU5Xam",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/8gS233OifhY/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-22",
             "titulo": "Adelante Bonaparte (I)",
             "artista": "standstillband",
