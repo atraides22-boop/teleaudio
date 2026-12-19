@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-18",
+            "titulo": "Escápula",
+            "artista": "Egon Soda",
+            "youtube": "https://youtu.be/A1fqD8Outo8?is=bJseRtvJK1LPzcfF",
+            "spotify": "https://open.spotify.com/track/3xmXCtiZjoNJf9t6xUvVcX?si=tnw7cmJyQUqamL2pS-CHOg&utm_source=copy-link&sci=spotify%3Acard-config%3A3AEwsNuE2qnwEHASuiAuIa",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/A1fqD8Outo8/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-17",
             "titulo": "A Ti Te Dio Por Reir",
             "artista": "Nena Daconte",
