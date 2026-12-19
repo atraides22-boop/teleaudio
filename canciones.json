@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-20",
+            "titulo": "Pablo Und Destruktion \"Limónov, desde Asturias al infierno\"",
+            "artista": "Discos .Humeantes",
+            "youtube": "https://youtu.be/Abnlp9QiGyo?is=Wg5O5e73BgdhadiO",
+            "spotify": "https://open.spotify.com/track/0a5ncQUnD66bd4rK6GZlDs?si=8nDd0DtJTcGQaB_CdFp3_A&utm_source=copy-link&sci=spotify%3Acard-config%3A4WgSGNAKjswXTD0HtjrUdJ",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/Abnlp9QiGyo/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-19",
             "titulo": "Corazon Hambriento (Acustico) ft. Abel Pintos",
             "artista": "India Martinez",
