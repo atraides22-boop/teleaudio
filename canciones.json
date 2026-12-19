@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-19",
+            "titulo": "Corazon Hambriento (Acustico) ft. Abel Pintos",
+            "artista": "India Martinez",
+            "youtube": "https://youtu.be/LohWK3M33LA?is=s-2V0jSWwvN6M6ji",
+            "spotify": "https://open.spotify.com/track/2O8pjEXQPQne5I2TtHPJJ5?si=WHKxsBvkT-S253PHu20jZA&utm_source=copy-link&sci=spotify%3Acard-config%3A2cdUYiO8gFjgxmFmWgzPmp",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/LohWK3M33LA/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-18",
             "titulo": "Escápula",
             "artista": "Egon Soda",
