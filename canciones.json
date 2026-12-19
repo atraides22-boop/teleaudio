@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-21",
+            "titulo": "A Mis Brazos",
+            "artista": "Tulsa",
+            "youtube": "https://youtu.be/RLFMxGxHKFI?is=9JkzmFvxcovEizB6",
+            "spotify": "https://open.spotify.com/track/4zyoiDMma6i6gbFESTSbU4?si=vtlrEupCSVmOlq-EO7TTRA&utm_source=copy-link&sci=spotify%3Acard-config%3A69h1CZcZt1jeSMY1T8x4ge",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/RLFMxGxHKFI/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-20",
             "titulo": "Pablo Und Destruktion \"Limónov, desde Asturias al infierno\"",
             "artista": "Discos .Humeantes",
