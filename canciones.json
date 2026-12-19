@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-25",
+            "titulo": "Prefiero Amar",
+            "artista": "Miguel Poveda",
+            "youtube": "https://youtu.be/n2NYs5UP5fs?is=BOctgGslqmPb5psz",
+            "spotify": "https://open.spotify.com/track/32nTPgs9ChN2woZAHQiPMc?si=C0UQdflhQjyG3LPNyBTUaA&utm_source=copy-link&sci=spotify%3Acard-config%3A2VuvDrW4DBvRC0dUMV8kTQ",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/n2NYs5UP5fs/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-24",
             "titulo": "Lucas",
             "artista": "Luz Casal",
