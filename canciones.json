@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-22",
+            "titulo": "Adelante Bonaparte (I)",
+            "artista": "standstillband",
+            "youtube": "https://youtu.be/bOvkrBT5RpA?is=jsCDAVERNWuz0RgM",
+            "spotify": "https://open.spotify.com/track/3gnxfPbgYLJCa0E5gNHuOw?si=0MIAqIZPTPO5l5LfFsrDCg&utm_source=copy-link&sci=spotify%3Acard-config%3A5n2zLmnvwhBzXDm2KGHKrM",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/bOvkrBT5RpA/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-21",
             "titulo": "A Mis Brazos",
             "artista": "Tulsa",
