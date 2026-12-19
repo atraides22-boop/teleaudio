@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-17",
+            "titulo": "A Ti Te Dio Por Reir",
+            "artista": "Nena Daconte",
+            "youtube": "https://youtu.be/lPOSjfS9wdc?is=b14Eu_uzpQDWUNWg",
+            "spotify": "https://open.spotify.com/track/6JJkdnh8PLRWMxayg2Ckzb?si=UYSh19i_RGCGWbaTGi1bSw&utm_source=copy-link&sci=spotify%3Acard-config%3A0KWroNEn9XjtEruDLJfolu",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/lPOSjfS9wdc/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-16",
             "titulo": "Charo",
             "artista": "Quique González & Los Detectives",
