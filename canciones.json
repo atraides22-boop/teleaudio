@@ -1,6 +1,15 @@
 {
     "canciones": [
         {
+            "fecha": "2026-12-24",
+            "titulo": "Lucas",
+            "artista": "Luz Casal",
+            "youtube": "https://youtu.be/QXL3pOSAUlc?is=ZgMRuAJg1ARaU16r",
+            "spotify": "https://open.spotify.com/track/6G8n56tDML84OgPntDUyiX?si=mW42ScnoQjmAdLix8aLBmA&utm_source=copy-link&sci=spotify%3Acard-config%3A5CzOaLjqxKUZDvxzr7ZIt6",
+            "likes": 0,
+            "portada": "https://i.ytimg.com/vi/QXL3pOSAUlc/hqdefault.jpg"
+        },
+        {
             "fecha": "2026-12-23",
             "titulo": "Esquina de la sombra (álbum Correntada)",
             "artista": "El Plan de la Mariposa",
